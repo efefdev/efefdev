@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 230" width="2560" height="230" fill="none">
+<style>
+  path { stroke-width: 19; stroke-miterlimit: 10; stroke-dasharray: 1 2; animation: ciz .55s cubic-bezier(.5,0,.3,1) backwards; }
+  line { stroke-dasharray: 2560; animation: uza 1.4s cubic-bezier(.6,0,.2,1) 550ms backwards; }
+  @keyframes ciz { from { stroke-dashoffset: 1; } }
+  @keyframes uza { from { stroke-dashoffset: 2560; } }
+  @media (prefers-reduced-motion: reduce) { path, line { animation: none; } }
+</style>
+<defs><clipPath id="k4_1"><rect x="-20" y="57.5" width="126" height="101.0"/></clipPath></defs>
+<g transform="translate(6 120.6) scale(0.3)" stroke="#a78bfa"><path d="M9.5 78A36 36 0 0 1 81.5 78V112.5A36 36 0 0 1 9.5 112.5Z" transform="translate(0.0 0)" pathLength="1" style="animation-delay:0ms"/><path d="M8 42.0H80L46 88.5A30 30 0 1 1 20 133.5" transform="translate(109.0 0)" pathLength="1" style="animation-delay:60ms"/></g>
+<g transform="translate(104.5 32.1) scale(0.86)" stroke="#ececec"><path d="M78 67H40A20.5 20.5 0 0 0 40 108H42A20.5 20.5 0 0 1 42 149H2" transform="translate(0.0 0)" pathLength="1" style="animation-delay:120ms"/><path d="M0 67H62" transform="translate(98.0 0)" pathLength="1" style="animation-delay:175ms"/><path d="M21 32.5V134A24 24 0 0 0 45 148.5H62" transform="translate(98.0 0)" pathLength="1" style="animation-delay:175ms"/><path d="M91.5 108A41 41 0 1 0 9.5 108A41 41 0 1 0 91.5 108" transform="translate(178.0 0)" pathLength="1" style="animation-delay:230ms"/><path d="M91.5 57.5V158" transform="translate(178.0 0)" pathLength="1" style="animation-delay:230ms"/><path d="M81.9 81.6A41 41 0 1 0 81.9 134.4" transform="translate(297.0 0)" pathLength="1" style="animation-delay:285ms"/><path d="M9.5 32.5V158" transform="translate(407.0 0)" pathLength="1" style="animation-delay:340ms"/><path d="M88 46L26 110L92 170" transform="translate(407.0 0)" pathLength="1" style="animation-delay:340ms" clip-path="url(#k4_1)"/><path d="M9.5 139V158" transform="translate(511.0 0)" pathLength="1" style="animation-delay:395ms"/></g>
+<line x1="0" y1="228" x2="2560" y2="228" stroke="rgba(255,255,255,.14)" stroke-width="2"/>
+</svg>
